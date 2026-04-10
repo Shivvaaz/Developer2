@@ -1,2 +1,1 @@
-# Developer2
-practice from note pad
+Hii Im a Developer
